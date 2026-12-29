@@ -1,0 +1,7 @@
+order_id,email,city,amount
+1, Asha@Mail.com ,pune,250
+2,ravi@mail.com,Delhi,"1,200"
+3,,Surat,90
+4,meera@mail.com,Pune,abc
+2,ravi@mail.com,Delhi,"1,200"
+5,john@mail.com, delhi ,460
